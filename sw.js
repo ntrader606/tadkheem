@@ -1,5 +1,5 @@
 /* Tadkheem service worker: shell cached on install, assets cached as they are used. */
-const VERSION = 'mxnbdfkm';
+const VERSION = 'mxnj6loe';
 const SHELL = `tadkheem-shell-${VERSION}`;
 const RUNTIME = `tadkheem-runtime-${VERSION}`;
 const SHELL_FILES = ['./', './index.html', './manifest.webmanifest'];
